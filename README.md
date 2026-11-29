@@ -101,6 +101,11 @@ consentimento, resultado, histórico e exclusão foram exercitados em navegador.
 
 ## Curadoria e avaliação
 
+Consulte a [auditoria do projeto](docs/PROJECT_AUDIT.md) e a avaliação específica
+das [bases brasileiras e do Pará](docs/BRAZIL_AUDIO_DATASETS.md) antes de ampliar
+o catálogo. Ocorrência geográfica serve como evidência auxiliar; não autoriza
+áudio nem confirma uma identificação.
+
 ```powershell
 uv run escuta query wikimedia "Turdus rufiventris" --limit 5 --output data/candidates.json
 # Revise manualmente táxon, autor, licença e termos; remova itens não aprovados.

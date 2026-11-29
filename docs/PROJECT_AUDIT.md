@@ -35,10 +35,12 @@ no workspace pesquisados. Nenhuma conexão SSH ou alteração remota foi tentada
 
 O catálogo local contém uma referência de áudio licenciada como CC0: *Turdus
 rufiventris*, registro Wikimedia 23284055, resolvido no GBIF como 2490718. A
-gravação pública descreve Curitiba, Paraná não foi afirmado e nenhuma coordenada
-precisa foi importada. Portanto, o estado atual tem uma espécie e uma gravação
-indexada, mas zero espécies com validação independente e zero evidências de
-ocorrência confirmada no estado do Pará.
+gravação pública descreve Curitiba; nenhuma coordenada precisa foi importada.
+Consultas de ocorrência ao GBIF encontraram candidatos no Pará para *Ramphastos
+tucanus* (5.690), *Ara ararauna* (1.259), *Amazona farinosa* (1.299) e
+*Cyphorhinus arada* (292), mas nenhum áudio ou ocorrência foi incorporado ao
+catálogo. Portanto, permanecem 1 espécie e 1 gravação indexadas, zero espécies
+com validação independente e zero espécies do catálogo com ocorrência no Pará.
 
 O modelo Perch possui 10.932 rótulos de aves, com 10.885 mapeamentos científicos
 não ambíguos no manifesto utilizado. Isso é capacidade do modelo, não cobertura
