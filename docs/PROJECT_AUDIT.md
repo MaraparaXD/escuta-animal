@@ -1,7 +1,7 @@
 # Auditoria do projeto Escuta Animal
 
-Data da auditoria: 28/11/2026  
-Repositório local: `D:\app para lulu`  
+Data da auditoria: 28/11/2026
+Repositório local: `D:\app para lulu`
 Destino autorizado: `https://github.com/MaraparaXD/escuta-animal.git`
 
 ## Estado encontrado
