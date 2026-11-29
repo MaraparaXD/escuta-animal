@@ -9,7 +9,7 @@ export default ({config}: ConfigContext): ExpoConfig => {
   return {
     ...config,
     name: 'Escuta', slug: 'escuta-bioacustica',
-    android: {...config.android, versionCode: 2},
+    android: {...config.android, versionCode: 3},
     plugins: [
       ...plugins,
       ['expo-build-properties', {android: {usesCleartextTraffic: preview}}],
