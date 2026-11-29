@@ -1,0 +1,8 @@
+.venv
+apps
+data
+artifacts
+.git
+.env
+output
+__pycache__

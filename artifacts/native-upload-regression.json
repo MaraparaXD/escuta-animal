@@ -1,0 +1,28 @@
+{
+  "version": "1.0.1",
+  "legacyErrorReproduced": true,
+  "uploads": [
+    {
+      "file": "picker.wav",
+      "duration": 2,
+      "playbackBytes": 64044
+    },
+    {
+      "file": "microphone.m4a",
+      "duration": 2.048,
+      "playbackBytes": 65580
+    }
+  ],
+  "multipart": [
+    {
+      "name": "picker.wav",
+      "bytes": 64334
+    },
+    {
+      "name": "microphone.m4a",
+      "bytes": 14928
+    }
+  ],
+  "sessionDeleted": true,
+  "scope": "Actual app API, RN FormData, Expo encoder and live backend; simulated native filesystem bridge. No physical device."
+}

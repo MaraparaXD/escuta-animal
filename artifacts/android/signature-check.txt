@@ -1,0 +1,18 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v3.2 scheme (APK Signature Scheme v3.2): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+V2 Signer: certificate DN: CN=Escuta Preview
+V2 Signer: certificate SHA-256 digest: 40cb6926aea71d12a693fc6c4e55533563cd7b7d9840c4176b4dd7b499dc8b86
+V2 Signer: certificate SHA-1 digest: 2bf1813d59177bbda759410cb9b225b03a345f47
+V2 Signer: certificate MD5 digest: 5093cf7426225eb00e75578f9b1c5ac6
+V2 Signer: key algorithm: RSA
+V2 Signer: key size (bits): 3072
+V2 Signer: public key SHA-256 digest: 223976fbe55ccad8a69ccd84ef9f3fa8532df39784f6d6d997e0d22165a94b93
+V2 Signer: public key SHA-1 digest: b63adf812974cd7be31d77a3eacbcd80791adbf8
+V2 Signer: public key MD5 digest: 3cb2a12727523b8c7eebef6a07595bc9

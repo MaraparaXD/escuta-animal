@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-10-26T14:04:09.779546+00:00",
+  "filename": "escuta-preview-1.0.1.apk",
+  "version": "1.0.1",
+  "version_code": 2,
+  "bytes": 46821174,
+  "sha256": "7b11e99ecd4899228a58769f7d5d70e085f1e6c1e63b443499ada8beb288d90b",
+  "signer_sha256": "40cb6926aea71d12a693fc6c4e55533563cd7b7d9840c4176b4dd7b499dc8b86",
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ],
+  "hermes_bundle_bytes": 2234740,
+  "backend_url": "http://192.168.1.11:8000",
+  "download_url": "http://192.168.1.11:8082/escuta-preview-1.0.1.apk",
+  "zip_crc_valid": true,
+  "download_verified": true,
+  "physical_device_tested": false
+}

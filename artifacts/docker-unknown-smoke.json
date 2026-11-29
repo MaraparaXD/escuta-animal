@@ -1,0 +1,55 @@
+{
+  "id": "7834fec8-4197-4822-843a-3f8821caf7d5",
+  "recording_id": "c7eaf65d-cfbf-43e7-a138-353583064ed0",
+  "filename": "noise.wav",
+  "duration": 2.0,
+  "state": "completed",
+  "stage": "Análise concluída",
+  "result": {
+    "outcome": "unknown",
+    "groups": [],
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.0,
+        "outcome": "unknown",
+        "group": null,
+        "events": [
+          {
+            "label": "White noise",
+            "raw_score": 0.57397
+          },
+          {
+            "label": "Noise",
+            "raw_score": 0.461049
+          },
+          {
+            "label": "Static",
+            "raw_score": 0.37919
+          },
+          {
+            "label": "Pink noise",
+            "raw_score": 0.349224
+          },
+          {
+            "label": "Spray",
+            "raw_score": 0.233487
+          }
+        ],
+        "confidence": null,
+        "candidates": [],
+        "species_hypotheses": []
+      }
+    ],
+    "confidence": null,
+    "model": "yamnet-google-v1",
+    "model_license": "Apache-2.0",
+    "species_model": null,
+    "processing_version": "audio-v1/yamnet-v1",
+    "duration": 2.0,
+    "latency_seconds": 0.129,
+    "notice": "Não há evidência suficiente para identificar um animal neste áudio."
+  },
+  "error": null,
+  "created_at": "2026-10-26T12:49:09.671305+00:00"
+}

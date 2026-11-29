@@ -1,0 +1,7 @@
+{
+  "species": "Turdus rufiventris",
+  "nearest_count": 1,
+  "vector_extension": "0.8.7",
+  "hnsw_index": 1,
+  "s3_bytes": 1237994
+}
