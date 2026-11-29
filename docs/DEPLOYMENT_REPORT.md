@@ -18,11 +18,18 @@
 - Usuário SSH: o valor foi lido do arquivo e não é repetido aqui.
 - Host key já estava presente em `~/.ssh/known_hosts` e a verificação estrita foi
   mantida.
-- A chave indicada pelo arquivo e as duas chaves pessoais alternativas foram
-  recusadas pelo servidor (`Permission denied (publickey)`). Nenhum comando de
-  inventário remoto chegou a executar.
-- Sistema operacional, Docker, portas, proxy, certificados e serviços existentes
-  permanecem não verificados. Nenhum serviço foi interrompido ou alterado.
+- A conexão foi estabelecida com a chave indicada no arquivo, usando sua
+  passphrase somente no terminal e mantendo `StrictHostKeyChecking=yes`.
+- Sistema: Ubuntu 26.04.1 LTS, kernel Linux 7.0.0-44-generic, 1 vCPU, 3,3 GiB
+  de RAM, 1 GiB de swap e 77 GiB de disco (70 GiB livres no inventário).
+- Docker, Docker Compose, PostgreSQL, Redis, Node.js e uv não estão instalados.
+- Nginx 1.28.3 está ativo; portas públicas 80/443/22. Fail2ban, unattended
+  upgrades, cron e rsyslog também estão ativos.
+- O único site identificado é `tiago.lat`/`www.tiago.lat`, servido de
+  `/var/www/portfolio` com certificado Let's Encrypt e Cloudflare na frente.
+  Não existe registro DNS `api.tiago.lat` na consulta realizada.
+- Nenhum comando de instalação, alteração de Nginx, migração ou restart foi
+  executado. O portfólio e os serviços existentes permanecem intactos.
 
 ## Preparação de produção
 
@@ -56,8 +63,12 @@ precisam ser descobertos na VPS ou fornecidos pelo operador.
 
 ## Próximos desbloqueios
 
-1. Concluir `gh auth login` no dispositivo e executar `git push -u origin main`.
-2. Corrigir a autorização SSH da VPS ou fornecer uma chave autorizada pelo
-   provedor; não enviar senha ou chave privada pelo chat.
-3. Inventariar a VPS, descobrir domínio/proxy/TLS e só então aplicar a stack
-   isolada com backup e rollback documentados.
+1. Escolher um subdomínio ou uma rota do domínio existente e criar o DNS no
+   Cloudflare; `api.tiago.lat` ainda não existe.
+2. Instalar Docker de forma explícita, após confirmar espaço e janela de
+   manutenção, ou escolher uma implantação nativa equivalente para a VPS de 1
+   vCPU.
+3. Fazer backup do Nginx e do portfólio, criar `/opt/escuta-animal`, configurar
+   segredos fora do Git, executar migrações e validar health/upload/inferência.
+4. Manter procedimento de rollback para remover somente a configuração do
+   Escuta e restaurar o arquivo do Nginx.
