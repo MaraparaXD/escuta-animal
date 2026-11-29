@@ -2,6 +2,9 @@
 
 ## GitHub
 
+> Atualização: o push foi concluído posteriormente na branch `main`; o inventário
+> abaixo registra o estado inicial e é superseded pela seção de atualização ao fim.
+
 - Destino autorizado: `https://github.com/MaraparaXD/escuta-animal.git`.
 - Branch local preparada: `main`.
 - Commits locais:
@@ -72,3 +75,29 @@ precisam ser descobertos na VPS ou fornecidos pelo operador.
    segredos fora do Git, executar migrações e validar health/upload/inferência.
 4. Manter procedimento de rollback para remover somente a configuração do
    Escuta e restaurar o arquivo do Nginx.
+## Atualização — prévia pública concluída
+
+As etapas abaixo foram executadas após o inventário inicial (sem alterar o
+portfólio existente):
+
+- O repositório foi publicado em `https://github.com/MaraparaXD/escuta-animal.git`
+  na branch `main`; os commits posteriores incluem `8638d12` e `74c0b9d`.
+- O projeto foi clonado em `/home/tiago/escuta-animal`; dependências Python e os
+  modelos YAMNet/Perch foram instalados com uv.
+- A API de prévia está disponível em `https://tiago.lat/escuta-api`, atrás do Nginx
+  existente e TLS/Cloudflare. O serviço `escuta-animal.service` é reiniciável no
+  gerenciador de usuário da VPS.
+- `GET /escuta-api/health` respondeu 200 com `model_ready=true`. O smoke test
+  externo (`scripts/smoke_api.py`) concluiu o fluxo completo com WAV sintético:
+  estado `completed`, resultado `unknown`, latência final de aproximadamente 6,4 s.
+- A configuração deliberadamente usa SQLite/arquivos locais e `PRODUCTION=false`
+  para teste rápido; não deve ser tratada como produção definitiva. O bootstrap de
+  referências foi limitado por HTTP 429 da Wikimedia.
+- O APK 1.0.2 foi compilado apontando para a rota HTTPS pública. Assinatura APK v2,
+  CRC, bundle, versionCode 3 e ABIs ARM32/ARM64 foram verificados; não houve teste
+  em aparelho físico.
+
+Rollback da prévia: parar `systemctl --user stop escuta-animal.service`, remover o
+snippet `/etc/nginx/snippets/escuta-api.conf`, restaurar
+`/home/tiago/tiago.lat.before-escuta` no site Nginx, testar e recarregar o Nginx,
+e então remover `/home/tiago/escuta-animal` se necessário.

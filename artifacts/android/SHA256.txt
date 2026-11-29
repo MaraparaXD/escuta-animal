@@ -1,2 +1,1 @@
-7b11e99ecd4899228a58769f7d5d70e085f1e6c1e63b443499ada8beb288d90b  escuta-preview-1.0.1.apk
-7b11e99ecd4899228a58769f7d5d70e085f1e6c1e63b443499ada8beb288d90b  escuta-preview.apk
+30b2bf41cd6b56755fc7661d2812b14cb82d74f637a0e52e4cbf032c6ccfbbaa  escuta-preview.apk

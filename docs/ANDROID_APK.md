@@ -94,3 +94,19 @@ keystore junto com o APK.
 O script verifica a assinatura com apksigner e grava `artifacts/android/SHA256.txt`.
 Builds de produção devem usar HTTPS, credenciais próprias de distribuição e uma
 versão de aplicativo incrementada. O EAS profile production gera AAB para a loja.
+## Entrega atual — 1.0.2 (API pública da VPS)
+
+O arquivo `artifacts/android/escuta-preview-1.0.2.apk` foi compilado em
+29/11/2026 com `https://tiago.lat/escuta-api` embutido no bundle. Ele usa
+versionCode 3, pacote `br.app.escuta` e suporta `arm64-v8a` e `armeabi-v7a`.
+SHA256: `30b2bf41cd6b56755fc7661d2812b14cb82d74f637a0e52e4cbf032c6ccfbbaa`.
+
+Para testar pela internet, instale esse APK e use a API pública; não é necessário
+deixar este computador ligado. A API respondeu HTTPS 200 e o smoke test externo
+com WAV concluiu upload, identificação, reprodução, histórico e remoção da sessão.
+Como o WAV é um sinal sintético, o resultado esperado é `unknown`.
+
+Esta é uma prévia controlada na VPS: SQLite e armazenamento local, `PRODUCTION=false`,
+um serviço uvicorn de usuário e um catálogo de referências ainda vazio. Não é a
+implantação final com PostgreSQL/S3; o catálogo opcional não foi populado porque a
+fonte Wikimedia respondeu HTTP 429 durante o bootstrap.

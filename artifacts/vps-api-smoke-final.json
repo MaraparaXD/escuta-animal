@@ -1,0 +1,55 @@
+{
+  "id": "ea3ba714-1012-44cf-b09f-c246ba35ad09",
+  "recording_id": "ae075969-92d6-4735-a9d5-36a436ffe7b6",
+  "filename": "picker.wav",
+  "duration": 2.0,
+  "state": "completed",
+  "stage": "Análise concluída",
+  "result": {
+    "outcome": "unknown",
+    "groups": [],
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.0,
+        "outcome": "unknown",
+        "group": null,
+        "events": [
+          {
+            "label": "Dial tone",
+            "raw_score": 0.798979
+          },
+          {
+            "label": "Telephone",
+            "raw_score": 0.696462
+          },
+          {
+            "label": "Busy signal",
+            "raw_score": 0.6898
+          },
+          {
+            "label": "Alarm",
+            "raw_score": 0.492831
+          },
+          {
+            "label": "Sidetone",
+            "raw_score": 0.373221
+          }
+        ],
+        "confidence": null,
+        "candidates": [],
+        "species_hypotheses": []
+      }
+    ],
+    "confidence": null,
+    "model": "yamnet-google-v1",
+    "model_license": "Apache-2.0",
+    "species_model": null,
+    "processing_version": "audio-v1/yamnet-v1",
+    "duration": 2.0,
+    "latency_seconds": 6.36,
+    "notice": "Não há evidência suficiente para identificar um animal neste áudio."
+  },
+  "error": null,
+  "created_at": "2026-11-29T03:47:05.637470+00:00"
+}
