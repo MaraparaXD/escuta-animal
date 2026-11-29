@@ -1,0 +1,23 @@
+[
+  {
+    "source": "wikimedia",
+    "source_id": "23284055",
+    "original_url": "https://commons.wikimedia.org/wiki/File:Turdus_rufiventris_brasilian.ogg",
+    "audio_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Turdus_rufiventris_brasilian.ogg",
+    "author": "Icoeng",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "scientific_name": "Turdus rufiventris",
+    "common_name": "Sabiá-laranjeira",
+    "group": "Aves",
+    "region": "Brasil",
+    "recorded_at": "2012-10-01",
+    "provenance": {
+      "title": "File:Turdus rufiventris brasilian.ogg",
+      "reviewed_at": "2026-10-26",
+      "description": "Canto e chamado de macho adulto avistado em Curitiba, Brasil. A data da gravação foi extraída da descrição, distinta da data de publicação.",
+      "expected_sha256": "ade31a6e1c0d33d69bff73d6fea958302a03f487ffe9622cf439cb5ea8a09498",
+      "metadata_verification": "MediaWiki imageinfo/extmetadata e página pública de licença. Localização exata não importada."
+    }
+  }
+]

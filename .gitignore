@@ -4,7 +4,7 @@ __pycache__/
 .ruff_cache/
 *.egg-info/
 .env
-data/
+/data/
 node_modules/
 .expo/
 dist/
