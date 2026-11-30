@@ -91,6 +91,9 @@ async function main() {
   const legacy = new NativeFormData();
   legacy.append('file', { uri: pathToFileURL(fixtures[0]).href, name: 'old.wav', type: 'audio/wav' });
   await assert.rejects(convertFormDataAsync(legacy), /Unsupported FormDataPart implementation/);
+  // An installed app can retain a token after the server database is reset.
+  // The first authenticated request must transparently create a new session.
+  storage.set('escuta-session', 'expired-session-regression');
   await api.initialize();
   const uploads = [];
   try {
@@ -110,7 +113,8 @@ async function main() {
     if (storage.size) await api.deleteSession();
   }
   const report = { version: localRequire('./package.json').version,
-    legacyErrorReproduced: true, uploads, multipart: sent, sessionDeleted: storage.size === 0,
+    legacyErrorReproduced: true, expiredSessionRecovered: true,
+    uploads, multipart: sent, sessionDeleted: storage.size === 0,
     scope: 'Actual app API, RN FormData, Expo encoder and live backend; simulated native filesystem bridge. No physical device.' };
   fs.mkdirSync(path.join(root, 'artifacts'), { recursive: true });
   fs.writeFileSync(path.join(root, 'artifacts/native-upload-regression.json'), JSON.stringify(report, null, 2));

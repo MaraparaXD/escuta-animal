@@ -35,7 +35,7 @@ export async function setApiUrl(value: string) {
   await storeToken(null); await AsyncStorage.setItem('escuta-api', base);
 }
 
-async function call<T>(path: string, init: RequestInit = {}, authenticated = true): Promise<T> {
+async function call<T>(path: string, init: RequestInit = {}, authenticated = true, retrySession = true): Promise<T> {
   const auth = authenticated ? await session() : null;
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 30000);
@@ -44,6 +44,17 @@ async function call<T>(path: string, init: RequestInit = {}, authenticated = tru
       ...init, signal: controller.signal,
       headers: {...(auth ? {Authorization: `Bearer ${auth}`} : {}), ...init.headers},
     });
+    if (response.status === 401 && authenticated && retrySession) {
+      // Sessions are intentionally server-side and can disappear after a reset,
+      // retention cleanup or a move to another API. Recover without asking the
+      // user to clear the app data. Only discard the token used by this request
+      // so concurrent requests cannot erase a newer session.
+      if (token === auth) {
+        token = null;
+        await storeToken(null);
+      }
+      return call<T>(path, init, authenticated, false);
+    }
     if (!response.ok) {
       let detail = 'Não foi possível concluir a solicitação.';
       try { const body = await response.json(); if (typeof body.detail === 'string') detail = body.detail; } catch {}

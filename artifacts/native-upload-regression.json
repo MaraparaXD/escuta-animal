@@ -1,6 +1,7 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.3",
   "legacyErrorReproduced": true,
+  "expiredSessionRecovered": true,
   "uploads": [
     {
       "file": "picker.wav",
@@ -14,6 +15,10 @@
     }
   ],
   "multipart": [
+    {
+      "name": "picker.wav",
+      "bytes": 64334
+    },
     {
       "name": "picker.wav",
       "bytes": 64334

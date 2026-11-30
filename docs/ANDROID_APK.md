@@ -110,3 +110,17 @@ Esta é uma prévia controlada na VPS: SQLite e armazenamento local, `PRODUCTION
 um serviço uvicorn de usuário e um catálogo de referências ainda vazio. Não é a
 implantação final com PostgreSQL/S3; o catálogo opcional não foi populado porque a
 fonte Wikimedia respondeu HTTP 429 durante o bootstrap.
+
+## Correção 1.0.3 — recuperação de sessão
+
+O APK `artifacts/android/escuta-preview-1.0.3.apk` corrige respostas
+`401 Sessão inválida` causadas por um token salvo no celular que não existe mais
+na VPS. Ao receber 401 em uma chamada autenticada, o cliente remove somente o
+token usado naquela chamada, cria uma sessão nova e repete a operação uma vez.
+
+A regressão foi validada contra `https://tiago.lat/escuta-api` iniciando com um
+token propositalmente vencido. Os uploads WAV e M4A, a reprodução e a remoção da
+sessão passaram. O APK usa versionCode 4, suporta ARM32/ARM64 e mantém a mesma
+assinatura das versões anteriores.
+
+SHA256: `738be870421d682aca2cf362ef8ba3e194ef2812427c847e1b36bf1bb7efbf76`.
